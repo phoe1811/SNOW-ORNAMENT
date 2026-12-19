@@ -2,6 +2,9 @@
 
 A custom 3D-printable snow ornament design created in Onshape for holiday and seasonal decorations.
 
+<img width="104" height="67" alt="image" src="https://github.com/user-attachments/assets/adacb170-6e09-4abc-831e-357089a8e039" />
+
+
  Download & View
 Printables:[Download the model on Printables](https://www.printables.com/model/1965245-snow-ornamenttt-for-decos)
 
@@ -13,5 +16,8 @@ NO USAGE OF A.I IN CAD JUST TOOK THIS DIRECT LINK MODIFIED FOR MAKING IT CLICKAB
 
 A custom 3D-printable PEN STAND design created in Onshape for holding your pens on your table so that your table looks good .
 I will be using this for my instruments.
+
+<img width="151" height="142" alt="image" src="https://github.com/user-attachments/assets/ec48c95d-2aa9-42b2-a208-2745d352100a" />
+
 
 You can download the STL file for this project from my [Printables page](https://www.printables.com/model/1965292-pen-stand).
