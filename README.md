@@ -8,3 +8,10 @@ Printables:[Download the model on Printables](https://www.printables.com/model/1
 Decorative hanging ornament 
 https://www.printables.com/model/1965245-snow-ornamenttt-for-decos
 NO USAGE OF A.I IN CAD JUST TOOK THIS DIRECT LINK MODIFIED FOR MAKING IT CLICKABLE FROM A.I.
+
+# Pen stand
+
+A custom 3D-printable PEN STAND design created in Onshape for holding your pens on your table so that your table looks good .
+I will be using this for my instruments.
+
+You can download the STL file for this project from my [Printables page](https://www.printables.com/model/1965292-pen-stand).
