@@ -22,3 +22,16 @@ I will be using this for my instruments.
 
 You can download the STL file for this project from my [Printables page](https://www.printables.com/model/1965292-pen-stand).
 [Pen Stand (3D Model on Printables)](https://www.printables.com/model/1965292-pen-stand)
+
+
+
+
+# SnowFace or smtg
+
+I made something unusual I just started making it and continued working on it So Just made smtg.  
+
+<img width="408" height="267" alt="image" src="https://github.com/user-attachments/assets/19164f34-98ce-4ad5-abc8-c7765c9ae871" />
+
+Printables link 
+
+[SnowFace (3D Model on Printables)](https://www.printables.com/model/1970638-snow-mens-face)
