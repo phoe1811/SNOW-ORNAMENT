@@ -50,6 +50,8 @@ Printables link
 
 # MERRY MUG
 
+<img width="169" height="140" alt="image" src="https://github.com/user-attachments/assets/89f0d996-38ad-4caf-8477-1a80a1761867" />
+
 
 [Download the MERRY MUG on Printables](https://www.printables.com/model/1974918-merry-mug)
 
