@@ -35,3 +35,14 @@ I made something unusual I just started making it and continued working on it So
 Printables link 
 
 [SnowFace (3D Model on Printables)](https://www.printables.com/model/1970638-snow-mens-face)
+
+
+
+# Merry Christmas Hanging Star
+
+
+ I MADE A GOOD DECO I THINK.
+<img width="622" height="550" alt="image" src="https://github.com/user-attachments/assets/11d60305-3074-4124-847b-1ef9562e6f1a" />
+
+
+[Merry Christmas Hanging Star (3D Model on Printables)](https://www.printables.com/model/1974851-merry-christmas-hanging-star)
