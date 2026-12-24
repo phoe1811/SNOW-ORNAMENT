@@ -46,3 +46,11 @@ Printables link
 
 
 [Merry Christmas Hanging Star (3D Model on Printables)](https://www.printables.com/model/1974851-merry-christmas-hanging-star)
+
+
+# MERRY MUG
+
+
+[Download the MERRY MUG on Printables](https://www.printables.com/model/1974918-merry-mug)
+
+I MADE JUST FOR EATING LIKE AS IT IS A BOWL BT IDK WHY I WROTE MUG THERE.
