@@ -80,7 +80,7 @@ I MADE JUST FOR EATING LIKE AS IT IS A BOWL BuT IDK WHY I WROTE MUG THERE.
 
 
 
-Santa 's House 
+ # Santa 's House 
 
 <img width="202" height="167" alt="Screenshot 2026-12-28 102613" src="https://github.com/user-attachments/assets/b07ae352-b9b2-4bb1-9395-2366be190c8a" />
 
@@ -89,7 +89,7 @@ Santa 's House
 - **Onshape CAD:** [View 3D Model on Onshape](https://cad.onshape.com/documents/74d6bd7a8cc0a0b1e8d3f0a6/w/67c291c4996adae88634b536/e/7f3ec784a9b7857e3955e7ed)
 
 
-Christmas Plate
+ # Christmas Plate
 
 <img width="371" height="302" alt="Screenshot 2026-12-25 002946" src="https://github.com/user-attachments/assets/a4897af5-3b87-44bd-8515-8d427d5c869f" />
 
